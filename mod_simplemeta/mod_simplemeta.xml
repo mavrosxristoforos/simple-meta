@@ -6,15 +6,15 @@
     <copyright>Copyright (C) 2024 Christopher Mavros. All rights reserved.</copyright>
     <license>GNU General Public License</license>
     <authorEmail>mavrosxristoforos@gmail.com</authorEmail>
-    <authorUrl>http://www.mavrosxristoforos.com/</authorUrl>
-<version>1.0.2</version>
+    <authorUrl>https://mavxr.com/</authorUrl>
+<version>1.0.3</version>
     <description>Simple Meta - A simple module to include meta data in any page.</description>
     <files>
         <filename module="mod_simplemeta">mod_simplemeta.php</filename>
         <folder>tmpl</folder>
     </files>
    <updateservers>
-      <server type="extension" priority="1" name="Simple Meta Updates">https://mavrosxristoforos.com/index.php?option=com_extensionupdater&amp;extension=simple_meta</server>
+      <server type="extension" priority="1" name="Simple Meta Updates">https://mavxr.com/index.php?option=com_extensionupdater&amp;extension=simple_meta</server>
    </updateservers>
     <languages folder="language">
         <language tag="en-GB">en-GB/en-GB.mod_simplemeta.ini</language>
