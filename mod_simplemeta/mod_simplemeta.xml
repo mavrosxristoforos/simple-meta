@@ -22,7 +22,7 @@
     </languages>
     <config><fields name="params">
       <fieldset name="basic">
-        <field name="meta_tags" type="textarea" filter="raw" label="MOD_SIMPLEMETA_META_TAGS_LBL" description="MOD_SIMPLEMETA_META_TAGS_DESC"/>
+        <field name="meta_tags" type="textarea" filter="\Joomla\CMS\Component\ComponentHelper::filterText" label="MOD_SIMPLEMETA_META_TAGS_LBL" description="MOD_SIMPLEMETA_META_TAGS_DESC"/>
       </fieldset>
     </fields></config>     
 </extension>
