@@ -3,12 +3,12 @@
     <name>Simple Meta</name>
     <author>Christopher Mavros</author>
     <creationDate>March 2024</creationDate>
-    <copyright>Copyright (C) 2024 Christopher Mavros. All rights reserved.</copyright>
+    <copyright>Copyright (C) 2008 Mavxr.com. All rights reserved.</copyright>
     <license>GNU General Public License</license>
     <authorEmail>mavrosxristoforos@gmail.com</authorEmail>
     <authorUrl>https://mavxr.com/</authorUrl>
-<version>1.0.3</version>
-    <description>Simple Meta - A simple module to include meta data in any page.</description>
+<version>1.1.3</version>
+    <description>MOD_SIMPLEMETA_XML_DESCRIPTION</description>
     <files>
         <filename module="mod_simplemeta">mod_simplemeta.php</filename>
         <folder>tmpl</folder>
@@ -18,10 +18,11 @@
    </updateservers>
     <languages folder="language">
         <language tag="en-GB">en-GB/en-GB.mod_simplemeta.ini</language>
+        <language tag="en-GB">en-GB/en-GB.mod_simplemeta.sys.ini</language>
     </languages>
     <config><fields name="params">
       <fieldset name="basic">
-        <field name="meta_tags" type="textarea" filter="raw" label="MOD_SIMPLEMETA_META_TAGS_LBL" description="MOD_SIMPLEMETA_METAD_TAGS_DESC"/>
+        <field name="meta_tags" type="textarea" filter="raw" label="MOD_SIMPLEMETA_META_TAGS_LBL" description="MOD_SIMPLEMETA_META_TAGS_DESC"/>
       </fieldset>
     </fields></config>     
 </extension>

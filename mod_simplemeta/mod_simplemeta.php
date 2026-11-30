@@ -10,9 +10,6 @@
 -------------------------------------------------------------------------*/
 \defined( '_JEXEC' ) or die( 'Restricted access' );
 
-use \Joomla\CMS\Factory;
 use \Joomla\CMS\Helper\ModuleHelper;
 
 require ModuleHelper::getLayoutPath('mod_simplemeta');
-
-?>

@@ -13,8 +13,6 @@
 use \Joomla\CMS\Factory;
 
 if (trim($params->get('meta_tags', '')) != '') {
-  $document = Factory::getDocument();
+  $document = Factory::getApplication()->getDocument();
   $document->addCustomTag(trim($params->get('meta_tags', '')));
 }
-
-?>
